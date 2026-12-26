@@ -1,0 +1,44 @@
+[
+  {
+    "id": "DEMO-1",
+    "date": "2027-01-06",
+    "time": "13:00",
+    "minutes": 15,
+    "step": "Review sample budget",
+    "category": "Demo finance",
+    "detail": "Synthetic example.",
+    "private": false,
+    "owner": "Owner",
+    "status": "Open",
+    "help": "",
+    "basis": "Suggested"
+  },
+  {
+    "id": "DEMO-2",
+    "date": "2027-02-04",
+    "time": "13:00",
+    "minutes": 15,
+    "step": "Review a sample personal action",
+    "category": "Demo personal",
+    "detail": "Synthetic example.",
+    "private": true,
+    "owner": "Owner",
+    "status": "Open",
+    "help": "",
+    "basis": "Suggested"
+  },
+  {
+    "id": "DEMO-3",
+    "date": "2027-03-11",
+    "time": "13:00",
+    "minutes": 15,
+    "step": "Update example meeting agenda",
+    "category": "Demo planning",
+    "detail": "Synthetic example.",
+    "private": false,
+    "owner": "Assistant",
+    "status": "Open",
+    "help": "",
+    "basis": "Suggested"
+  }
+]
